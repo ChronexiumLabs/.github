@@ -56,7 +56,7 @@ Our planned public research ecosystem includes:
 Projects are subject to independent research, validation and security review before public release.
 
 ## 04 — Scientific Standards
-
+[View Scientific References & Research Bibliography](https://github.com/ChronexiumLabs/.github/blob/HEAD/docs/SCIENTIFIC_REFERENCES.md)
 Our development methodology emphasizes:
 
 - Mathematical integrity
